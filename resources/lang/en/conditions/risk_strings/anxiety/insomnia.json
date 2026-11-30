@@ -1,15 +1,19 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "anxiety_insomnia0",
         "strings": [
+            "m_c's anxieties have left {PRONOUN/m_c/object} unable to sleep lately.",
+            "m_c is struggling to sleep.",
+            "m_c is experiencing a bout of insomnia."
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "anxiety_insomnia1",
         "strings": [
+            "m_c pads into r_c0's den ate at night, sheepishly waking {PRONOUN/r_c0/object} up to ask if {PRONOUN/r_c0/subject} {VERB/r_c0/have/has} any herbs to help {PRONOUN/m_c/obect} sleep."
         ],
         "involved_cats": {
             "m_c": {},

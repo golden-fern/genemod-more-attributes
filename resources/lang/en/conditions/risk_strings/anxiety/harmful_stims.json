@@ -1,27 +1,15 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "anxiety_harmful_stims0",
         "strings": [
+            			"Recently, when m_c starts getting anxious, {PRONOUN/m_c/subject} {VERB/m_c/start/starts} biting {PRONOUN/m_c/poss} body.",
+			"m_c works off {PRONOUN/m_c/poss} anxiety by grooming {PRONOUN/m_c/self} - perhaps a bit too much.",
+            			"m_c starts pulling out {PRONOUN/m_c/poss} fur when {PRONOUN/m_c/subject} {VERB/m_c/get/gets} anxious."
+
+
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

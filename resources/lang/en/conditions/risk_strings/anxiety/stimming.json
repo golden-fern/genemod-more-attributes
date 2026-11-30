@@ -1,27 +1,13 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "anxiety_stimming0",
         "strings": [
+            "m_c has been stimming to help cope with {PRONOUN/m_c/poss} anxieties.",
+            "m_c has been stimming lately.",
+            "m_c keeps doing repetitive motions with {PRONOUN/m_c/poss} paws: it seems to help {PRONOUN/m_c/objject} calm down."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

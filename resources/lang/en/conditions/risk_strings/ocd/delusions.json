@@ -1,0 +1,13 @@
+[
+    {
+        "event_id": "ocd_delusions0",
+        "strings": [
+            "{PRONOUN/m_c/poss} Clanmates just don't understand, m_c has to do this or something bad will happen!",
+            "m_c is experiencing delusions.",
+            "No matter how much {PRONOUN/m_c/poss} clanmates show {PRONOUN/m_c/objject} otherwise, {PRONOUN/m_c/subject} still believes in {PRONOUN/m_c/poss} delusions."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

@@ -1,0 +1,13 @@
+[
+    {
+        "event_id": "panic_disorder_panic_attack0",
+        "strings": [
+            "m_c has had a panic attack.",
+            "No matter how {PRONOUN/m_c/subject} {VERB/m_c/try/tries}, {PRONOUN/m_c/subject} just can't calm {PRONOUN/m_c/self} down.",
+            "m_c's vision narrows and {PRONOUN/m_c/poss} breathing speedsup: the telltale signs of a panic attack."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

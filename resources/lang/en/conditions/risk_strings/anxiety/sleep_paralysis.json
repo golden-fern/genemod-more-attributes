@@ -1,15 +1,21 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "anxiety_sleep_paralysis0",
         "strings": [
+                        "It seems like cats of the Dark Forest have found their way into the camp, m_c's been telling {PRONOUN/m_c/poss} Clanmates of them haunting {PRONOUN/m_c/poss} sleep.",
+            "Strange monsters have been stalking around m_c.",
+            "m_c lays awake, unable to move, staring at the shadows moving in {PRONOUN/m_c/poss} den."
+
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "anxiety_sleep_paralysis1",
         "strings": [
+                        "In the early hours of the morning, m_c goes to r_c0 to ask {PRONOUN/r_c0/object} if there's anything {PRONOUN/m_c/subject} can do to get rid of the monsters stalking {PRONOUN/m_c/object} when {PRONOUN/m_c/subject} {VERB/m_c/wake/wakes} up."
+
         ],
         "involved_cats": {
             "m_c": {},
