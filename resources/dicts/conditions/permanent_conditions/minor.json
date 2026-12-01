@@ -1096,8 +1096,7 @@
         "risks": {
 			"torn_pelt": 0.1,
 			"small_cut": 0.1,
-			"harmful_stims": 0.05,
-			"scrapes": 0.05
+			"harmful_stims": 0.05
 			
         },
         "treatment_strength": {
