@@ -1,0 +1,13 @@
+[
+    {
+        "event_id": "did_info_loss0",
+        "strings": [
+            "m_c just can't remember what {PRONOUN/m_c/subject} {VERB/m_c/were/was} doing.",
+            "m_c is experiencing info loss.",
+            "m_c has been struggling to remember simple things lately."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]
