@@ -1,27 +1,13 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "intellectual_developmental_disorder_word_loss0",
         "strings": [
+            "m_c is struggling to remember {PRONOUN/m_c/poss} words.",
+            "m_c is experiencing word loss.",
+            "m_c keeps stumbling over {PRONOUN/m_c/poss} words."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

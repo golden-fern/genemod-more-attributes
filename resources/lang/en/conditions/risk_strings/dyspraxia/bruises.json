@@ -1,27 +1,13 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "dyspraxia_bruises0",
         "strings": [
+            "m_c keeps tripping over {PRONOUN/m_c/poss} paws, and ends up bruised.",
+            "m_c has gotten bruises.",
+            "m_c keeps bumping into things, and has gotten bruises."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

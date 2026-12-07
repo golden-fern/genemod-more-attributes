@@ -1,15 +1,21 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "intellectual_developmental_disorder_language_disorder0",
         "strings": [
+            "m_c often struggles to put {PRONOUN/m_c/poss} thoughts into words. {PRONOUN/m_c/subject} may have a language disorer.",
+            "m_c has always struggled to process language, but {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} just realized that that might not be a universal experience.",
+            "The deputy scolds m_c for failing to follow an instruction {PRONOUN/m_c/subject} {VERB/m_c/were/was} given, but {PRONOUN/m_c/subject} just didn't understand it.",
+            "m_c has eveloped a language disorder."
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "intellectual_developmental_disorder_language_disorder1",
         "strings": [
+            "m_c comes to r_c0, concerned about {PRONOUN/m_c/poss} difficulties understanding language. r_c0 tells {PRONOUN/m_c/object} that {PRONOUN/m_c/subjejct} may have a language disorder.",
+            "r_c0 has iagnosed m_c with a language disorder."
         ],
         "involved_cats": {
             "m_c": {},
