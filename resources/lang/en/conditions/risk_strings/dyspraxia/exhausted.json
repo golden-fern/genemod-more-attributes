@@ -1,27 +1,13 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "dyspraxia_exhausted0",
         "strings": [
+            "m_c has been exhausted lately.",
+            "m_c has been mroe lethargic than usual.",
+            "m_c is feeling exhausted, barely able to pull {PRONOUN/m_c/self} out of {PRONOUN/m_c/poss} nest."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

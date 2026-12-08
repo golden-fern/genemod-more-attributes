@@ -1,15 +1,19 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "absent_absence0",
         "strings": [
+            "m_c is experiencing a bout of absence.",
+            "m_c stares off into the distance, seemingly absent from {PRONOUN/m_c/poss} body.",
+            "While m_c is walking around, {PRONOUN/m_c/subject} {VERB/m_c/seem/seems} a little out of it."
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "absent_absence1",
         "strings": [
+            "r_c0 brings m_c into {PRONOUN/m_c/poss} den to monitor {PRONOUN/m_c/object} during {PRONOUN/m_c/poss} absence."
         ],
         "involved_cats": {
             "m_c": {},

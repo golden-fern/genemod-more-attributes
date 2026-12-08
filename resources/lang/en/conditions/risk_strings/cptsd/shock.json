@@ -1,15 +1,18 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "cptsd_shock0",
         "strings": [
+            "m_c has gone into shock.",
+            "m_c is experiencing some shock."
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "cptsd_shock1",
         "strings": [
+            "r_c0 is watching over m_c during {PRONOUN/m_c/poss} shock, making sure {PRONOUN/m_c/subject} {VERB/m_c/are/is} safe."
         ],
         "involved_cats": {
             "m_c": {},

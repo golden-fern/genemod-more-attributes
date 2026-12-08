@@ -1,15 +1,19 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "schizoaffective_catatonia0",
         "strings": [
+            "m_c has become catatonic.",
+            "m_c is experiencing catatonia.",
+            "m_c has become unresponsive and catatonic."
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "schizoaffective_catatonia1",
         "strings": [
+            "r_c0 brings m_c into {PRONOUN/r_c0/poss} den to monitor {PRONOUN/m_c/object} during {PRONOUN/m_c/poss} catatonia."
         ],
         "involved_cats": {
             "m_c": {},

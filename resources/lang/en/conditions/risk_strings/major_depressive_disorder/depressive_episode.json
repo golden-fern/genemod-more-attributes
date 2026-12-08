@@ -2,6 +2,9 @@
     {
         "event_id": "cond_risk0",
         "strings": [
+            "m_c is experiencing a depressive episode.",
+            "m_c's depression has been especially bad this moon.",
+            "m_c just stares at the wall, unable to bring {PRONOUN/m_c/self} to get out of {PRONOUN/m_c/poss} nest."
         ],
         "involved_cats": {
             "m_c": {}
@@ -10,6 +13,7 @@
 	{
         "event_id": "cond_risk1",
         "strings": [
+            "r_c0 is concerned about m_c, {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} been dealing with a bout of depression."
         ],
         "involved_cats": {
             "m_c": {},

@@ -2,26 +2,13 @@
     {
         "event_id": "cond_risk0",
         "strings": [
+            "m_c has been struggling to speak lately.",
+            "m_c's words are coming out jumbled.",
+            "m_c is experiencing word loss.",
+            "m_c just can't get {PRONOUN/m_c/poss} words to come out how {PRONOUN/m_c/subject} {VERB/m_c/want/wants}."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

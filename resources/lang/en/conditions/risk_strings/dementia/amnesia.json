@@ -2,26 +2,13 @@
     {
         "event_id": "cond_risk0",
         "strings": [
+            "m_c can barely remember the past moon.",
+            "m_c is experiencing a bout of amnesia.",
+            "m_c can barely remember {PRONOUN/m_c/poss} clanmates these days.",
+            "m_c is struggling to remember anything that has happened lately."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

@@ -1,27 +1,13 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "dyspraxia_tremors0",
         "strings": [
+            "m_c has been experiencing tremors.",
+            "No matter how hard m_c tries, {PRONOUN/m_c/subject} just can't stop the tremors wracking {PRONOUN/m_c/poss} body.",
+            "m_c is having tremors."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

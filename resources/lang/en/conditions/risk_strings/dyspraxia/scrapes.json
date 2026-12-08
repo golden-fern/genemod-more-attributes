@@ -1,27 +1,14 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "dyspraxia_scrapes0",
         "strings": [
+            "m_c's lack of coordination has led to {PRONOUN/m_c/object} getting some scrapes.",
+            "m_c is all scraped up.",
+            "m_c has gotten some scrapes.",
+            "m_c tripped and fell, and ended up with some scrapes."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

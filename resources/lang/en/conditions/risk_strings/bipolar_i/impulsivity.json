@@ -2,26 +2,11 @@
     {
         "event_id": "cond_risk0",
         "strings": [
+            "m_c has been acting impulsively lately.",
+            "m_c impulsively runs off before {PRONOUN/m_c/subject} are even told {PRONOUN/m_c/poss} patrol assignment."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]
