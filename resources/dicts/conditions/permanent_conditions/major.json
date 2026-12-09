@@ -498,7 +498,7 @@
             "joint_pain": 0.1,
             "severe_headache": 0.05,
             "constantly_dizzy": 0.01,
-            "persistent_headaches": 0.01,
+            "persistent_headaches": 0.01
         },
         "treatment_strength": {
             "1": [

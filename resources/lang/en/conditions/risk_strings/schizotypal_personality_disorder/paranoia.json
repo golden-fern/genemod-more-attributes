@@ -13,7 +13,7 @@
 	{
         "event_id": "schizotypal_personality_disorder_risk1",
         "strings": [
-		"Despite reassurances from r_c0, m_c insists that everyone is out to get {PRONOUN/m_c/object}.",
+		"Despite reassurances from r_c0, m_c insists that everyone is out to get {PRONOUN/m_c/object}."
 		
         ],
         "involved_cats": {
