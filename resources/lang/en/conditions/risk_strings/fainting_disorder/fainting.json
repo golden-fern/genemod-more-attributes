@@ -15,7 +15,7 @@
 	{
         "event_id": "fainting_disorder_fainting1",
         "strings": [
-			"r_c pads over to check on m_c when {PRONOUN/r_c/subject} {VERB/m_c/realize/realizes} that m_c has fainted standing up.",
+			"r_c pads over to check on m_c when {PRONOUN/r_c/subject} {VERB/m_c/realize/realizes} that m_c has fainted standing up."
 
         ],
         "involved_cats": {

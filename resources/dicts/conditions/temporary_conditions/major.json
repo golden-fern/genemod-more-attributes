@@ -2934,35 +2934,5 @@
         },
         "possible_scars": [
         ]
-    },
-    "absent": {
-        "tags": [],
-        "severity": "major",
-        "duration": 3,
-        "mortality": {
-		},
-        "infectiousness": 0.0,
-        "immune_system_effect": 0.1,
-        "side_effect": {
-		},
-        "progression": {
-            "absence": {
-                "when": "HEALED",
-                "chance": 0.05,
-                "allow_scar": false
-            }
-		},
-        "risks": {
-        },
-        "treatment_strength": {
-            "1": [
-            ],
-            "2": [
-            ],
-            "3": [
-            ]
-        },
-        "possible_scars": [
-        ]
     }
 }

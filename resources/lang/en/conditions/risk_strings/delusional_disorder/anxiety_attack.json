@@ -12,7 +12,7 @@
 	{
         "event_id": "delusional_disorder_anxiety_attack1",
         "strings": [
-		"r_c0 gently halpe m_c to a safe spot while {PRONOUN/m_c/subject} has an anxiety attack.
+		"r_c0 gently helps m_c to a safe spot while {PRONOUN/m_c/subject} has an anxiety attack."
         ],
         "involved_cats": {
             "m_c": {},

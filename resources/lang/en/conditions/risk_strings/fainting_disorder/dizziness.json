@@ -5,7 +5,7 @@
 			"m_c stood up too fast and got dizzy.",
 			"m_c staggers when {PRONOUN/m_c/subject} {VERB/m_c/try/tries} to stand up.",
 			"The world tilts around m_c when {PRONOUN/m_c/subject} {VERB/m_c/stand/stands} up.",
-			"m_c feels cold and dizzy when {PRONOUN/m_c/subject} {VERB/m_c/stand/stands} up.",
+			"m_c feels cold and dizzy when {PRONOUN/m_c/subject} {VERB/m_c/stand/stands} up."
 
         ],
         "involved_cats": {

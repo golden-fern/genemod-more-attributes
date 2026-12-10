@@ -519,6 +519,27 @@
             "3": [ ]
         }
     },
+    "ehlers_danlos": {
+        "severity": "minor",
+        "can_be_congenital": true,
+        "can_be_acquired": false,
+        "moons_until_discovery": [ 1, 2 ],
+        "mortality": { },
+        "immune_system_effect": 0.0,
+        "progression": { },
+        "risks": {
+            "bruises": 0.1,
+            "fatigue": 0.05,
+            "dizziness": 0.02,
+            "dislocated_joint": 0.1,
+            "subluxated_joint": 0.07
+        },
+        "treatment_strength": {
+            "1": [ ],
+            "2": [ ],
+            "3": [ ]
+        }
+    }, 
 	"visual snow": {
         "severity": "minor",
         "can_be_congenital": true,
@@ -651,6 +672,30 @@
         },
         "risks": {
             "hypertension": 0.5
+        },
+        "treatment_strength": {
+            "1": [],
+            "2": [],
+            "3": []
+        },
+        "possible_scars": []
+    },
+    "pots": {
+        "severity": "minor",
+        "can_be_congenital": true,
+        "can_be_acquired": true,
+		"genetic_only": false,
+        "moons_until_discovery": [ 8, 24 ],
+        "mortality": {
+		},
+        "immune_system_effect": 0.0,
+        "progression": {
+        },
+        "risks": {
+            "dizziness": 0.15,
+            "fatigue": 0.1,
+            "tachycardia": 0.05,
+            "fainting": 0.02
         },
         "treatment_strength": {
             "1": [],

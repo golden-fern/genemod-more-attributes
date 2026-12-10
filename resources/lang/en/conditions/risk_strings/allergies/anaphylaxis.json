@@ -8,7 +8,8 @@
             "m_c": {},
             "r_c0": {
                 "status": [
-                    "medicine cat"
+                    "medicine cat",
+                    "medicine cat apprentice"
                 ],
                 "group": [
                     "match:m_c"
@@ -19,7 +20,8 @@
     {
         "event_id": "allergies_anaphylaxis1",
         "strings": [
-		"m_c's allergies have given {PRONOUN/m_c/object} an anaphylactic attack!"
+		"m_c's allergies have given {PRONOUN/m_c/object} an anaphylactic attack!",
+        "m_c is having an anaphylactic attack."
         ],
         "involved_cats": {
             "m_c": {}

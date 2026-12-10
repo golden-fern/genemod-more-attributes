@@ -13,7 +13,7 @@
 	{
         "event_id": "fainting_disorder_scrapes01",
         "strings": [
-			"r_c asks what happened when m_c got all scraped up and m_c answered that {PRONOUN/m_c/subject} got scraped up in order to avoid fainting.",
+			"r_c asks what happened when m_c got all scraped up and m_c answered that {PRONOUN/m_c/subject} got scraped up in order to avoid fainting."
 
         ],
         "involved_cats": {

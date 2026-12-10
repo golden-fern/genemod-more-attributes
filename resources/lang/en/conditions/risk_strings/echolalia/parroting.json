@@ -13,7 +13,7 @@
 	{
         "event_id": "echolalia_parroting1",
         "strings": [
-					"r_c0 purrs in amusement when m_c parrots {PRONOUN/r_c0/poss} words back.",
+					"r_c0 purrs in amusement when m_c parrots {PRONOUN/r_c0/poss} words back."
 
         ],
         "involved_cats": {

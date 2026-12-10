@@ -13,7 +13,7 @@
 	{
         "event_id": "cond_risk1",
         "strings": [
-		"m_c goes to see r_c: {PRONOUN/m_c/poss} blood pressure has dropped again."\
+		"m_c goes to see r_c0: {PRONOUN/m_c/poss} blood pressure has dropped again."
         ],
         "involved_cats": {
             "m_c": {},
