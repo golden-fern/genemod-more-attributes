@@ -1,0 +1,25 @@
+[
+{
+    "event_id": "hoarding_disorder_indesicion0",
+    "strings": [],
+    "involved_cats": {
+        "m_c": {}
+    }
+},
+{
+    "event_id": "hoarding_disorder_indesicion1",
+    "strings": [],
+    "involved_cats": {
+        "m_c": {},
+        "r_c0": {
+            "status": [
+                "healer",
+                "healer apprentice"
+            ],
+            "group": [
+                "match:m_c"
+            ]
+        }
+    }
+}
+]

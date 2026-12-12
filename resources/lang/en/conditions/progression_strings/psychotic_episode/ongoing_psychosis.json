@@ -1,0 +1,25 @@
+[
+{
+    "event_id": "psychotic_episode_ongoing_psychosis0",
+    "strings": [],
+    "involved_cats": {
+        "m_c": {}
+    }
+},
+{
+    "event_id": "psychotic_episode_ongoing_psychosis1",
+    "strings": [],
+    "involved_cats": {
+        "m_c": {},
+        "r_c0": {
+            "status": [
+                "healer",
+                "healer apprentice"
+            ],
+            "group": [
+                "match:m_c"
+            ]
+        }
+    }
+}
+]

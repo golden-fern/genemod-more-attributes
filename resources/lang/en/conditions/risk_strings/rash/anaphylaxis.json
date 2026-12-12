@@ -1,0 +1,25 @@
+[
+{
+    "event_id": "rash_anaphylaxis0",
+    "strings": [],
+    "involved_cats": {
+        "m_c": {}
+    }
+},
+{
+    "event_id": "rash_anaphylaxis1",
+    "strings": [],
+    "involved_cats": {
+        "m_c": {},
+        "r_c0": {
+            "status": [
+                "healer",
+                "healer apprentice"
+            ],
+            "group": [
+                "match:m_c"
+            ]
+        }
+    }
+}
+]

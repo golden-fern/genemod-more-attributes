@@ -1,0 +1,25 @@
+[
+{
+    "event_id": "partial_hearing_loss_one_ear_deaf_one_ear0",
+    "strings": [],
+    "involved_cats": {
+        "m_c": {}
+    }
+},
+{
+    "event_id": "partial_hearing_loss_one_ear_deaf_one_ear1",
+    "strings": [],
+    "involved_cats": {
+        "m_c": {},
+        "r_c0": {
+            "status": [
+                "healer",
+                "healer apprentice"
+            ],
+            "group": [
+                "match:m_c"
+            ]
+        }
+    }
+}
+]
