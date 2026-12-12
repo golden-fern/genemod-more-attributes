@@ -1,6 +1,6 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "bpd_hallucinations0",
         "strings": [
         ],
         "involved_cats": {
@@ -8,7 +8,7 @@
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "bpd_hallucinations1",
         "strings": [
         ],
         "involved_cats": {

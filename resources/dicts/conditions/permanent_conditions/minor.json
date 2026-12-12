@@ -1257,9 +1257,8 @@
         "progression": {
         },
         "risks": {
-			"depersonalization": 0.25,
-			"derealization": 0.25,
-			"emotionally_numb": 0.1,
+			"depersonalization": 0.15,
+			"derealization": 0.15,
 			"amnesia": 0.05,
 			"brain_fog": 0.05,
 			"delusions": 0.03
