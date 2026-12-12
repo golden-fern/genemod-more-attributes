@@ -1342,5 +1342,30 @@
         },
         "possible_scars": [
         ]
+    },
+	"favorite_person": {
+        "tags": [],
+        "severity": "major",
+        "duration": 3,
+        "mortality": {
+		},
+        "infectiousness": 0.0,
+        "immune_system_effect": 0.0,
+        "side_effect": {},
+        "progression": {
+		},
+        "risks": {
+        },
+        "treatment_strength": {
+            "1": [
+				"thyme"
+            ],
+            "2": [
+            ],
+            "3": [
+            ]
+        },
+        "possible_scars": [
+        ]
     }
 }
