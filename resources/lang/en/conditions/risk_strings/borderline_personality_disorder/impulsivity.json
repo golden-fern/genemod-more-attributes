@@ -1,14 +1,16 @@
 [
     {
-        "event_id": "bpd_depressive_episode0",
+        "event_id": "bpd_manic_episode0",
         "strings": [
-        ],
+            "m_c has been more impulsive than usual.",
+            "m_c has been behaving impulsively this moon.",
+            "m_c has been making impulsive desicions."        ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "bpd_depressive_episode1",
+        "event_id": "bpd_manic_episode1",
         "strings": [
         ],
         "involved_cats": {

@@ -1418,11 +1418,13 @@
 			"favorite_person": 0.1,
 			"bpd_split": 0.1,
 			"paranoia": 0.035, 
-			"manic_episode": 0.1,
-			"depressive_episode": 0.1,
+			"impulsivity": 0.1,
+			"emotionally_numb": 0.1,
 			"derealization": 0.02,
 			"hallucinations": 0.01,
-			"catatonia": 0.01
+            "delusions": 0.01,
+			"catatonia": 0.01,
+            "psychotic_episode": 0.05
         },
         "treatment_strength": {
             "1": [],
@@ -1464,9 +1466,8 @@
         "progression": {
         },
         "risks": {
-			"compulsive_lying": 0.1,
-			"low_empathy": 0.05,
-			"manic_episode": 0.1,
+			"compulsive_lying": 0.05,
+			"low_empathy": 0.1,
 			"shutdown": 0.05
         },
         "treatment_strength": {

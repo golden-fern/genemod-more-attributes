@@ -2,6 +2,9 @@
     {
         "event_id": "bpd_catatonia0",
         "strings": [
+            "m_c has become catatonic.",
+            "m_c doesn't respond to anything around {PRONOUN/m_c/object}. {PRONOUN/m_c/subject/CAP} {VERB/m_c/have/has} become catatonic.",
+            "m_c is experiencing an episode of catatonia."
         ],
         "involved_cats": {
             "m_c": {}
@@ -10,6 +13,8 @@
 	{
         "event_id": "bpd_catatonia1",
         "strings": [
+            "A clanmate beings m_c to r_c0's den, worried about the fact that {PRONOUN/m_c/subject} {VERB/m_c/are/is}n't responding to anything.",
+            "r_c0 monitors m_c closely, as {PRONOUN/m_c/subject} {VERB/m_c/have/has} become catatonic."
         ],
         "involved_cats": {
             "m_c": {},

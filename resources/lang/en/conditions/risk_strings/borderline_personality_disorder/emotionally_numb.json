@@ -1,0 +1,14 @@
+[
+    {
+        "event_id": "bpd_emotionally_numb0",
+        "strings": [
+            "m_c has been feeling numb lately.",
+            "m_c has stopped feeling like {PRONOUN/m_c/self}. Actually, {PRONOUN/m_c/subject} {VERB/m_c/have/has} feeling much of anything.",
+				"m_c can barely move {PRONOUN/m_c/self} to anger or tears anymore.",
+				"These days, m_c just feels numb."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

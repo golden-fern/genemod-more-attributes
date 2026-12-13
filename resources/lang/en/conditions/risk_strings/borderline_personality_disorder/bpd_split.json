@@ -2,6 +2,8 @@
     {
         "event_id": "bpd_bpd_split0",
         "strings": [
+            "m_c thinks that no cat has any flaws and that everyone is perfect, and it's affecting {PRONOUN/m_c/poss} relationships.",
+				"m_c goes around camp, saying that {PRONOUN/m_c/subject} hate everything and everyone. {PRONOUN/m_c/poss/CAP} Clanmates think that {PRONOUN/m_c/subject} {VERB/m_c/are/is} experiencing a split."
         ],
         "involved_cats": {
             "m_c": {}
@@ -10,6 +12,7 @@
 	{
         "event_id": "bpd_bpd_split1",
         "strings": [
+            "r_c0 notices that m_c cannot think rationally, and is lashing out at every cat around {PRONOUN/m_c/object}."
         ],
         "involved_cats": {
             "m_c": {},

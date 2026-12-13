@@ -1,27 +1,13 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "npd_compulsive_lying0",
         "strings": [
+            "m_c has been making {PRONOUN/m_c/poss} achievements seem more grandiose than they actually were.",
+            "m_c has been compulsively lying.",
+            "m_c knows it's wrong, but {PRONOUN/m_c/subjject} just can't help lying to make {PRONOUN/m_c/self} seem more impressive than {PRONOUN/m_c/subject} {VERB/m_c/are/is}."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]
