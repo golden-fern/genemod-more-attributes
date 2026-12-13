@@ -1,25 +1,12 @@
 [
 {
     "event_id": "avoidant_personality_disorder_depressive_episode0",
-    "strings": [],
+    "strings": [
+        "m_c has fallen into a depressive episode.",
+        "m_c's fear of rejection has led to avoidance of any relationships, causing {PRONOUN/m_c/object} to have a depressive episode."
+    ],
     "involved_cats": {
         "m_c": {}
-    }
-},
-{
-    "event_id": "avoidant_personality_disorder_depressive_episode1",
-    "strings": [],
-    "involved_cats": {
-        "m_c": {},
-        "r_c0": {
-            "status": [
-                "healer",
-                "healer apprentice"
-            ],
-            "group": [
-                "match:m_c"
-            ]
-        }
     }
 }
 ]

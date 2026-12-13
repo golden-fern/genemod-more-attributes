@@ -1490,9 +1490,6 @@
         },
         "risks": {
 			"anxiety_attack": 0.1,
-			"anxiety": 0.05,
-			"major_depressive_disorder": 0.01,
-			"dysthymia": 0.005,
 			"depressive_episode": 0.05
         },
         "treatment_strength": {
@@ -1515,8 +1512,7 @@
         },
         "risks": {
 			"favorite_person": 0.1,
-			"anxiety_attack": 0.2,
-			"anxiety": 0.03
+			"anxiety_attack": 0.2
         },
         "treatment_strength": {
             "1": [],
