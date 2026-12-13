@@ -1,25 +1,15 @@
 [
-{
-    "event_id": "ocpd_obsessions0",
-    "strings": [],
-    "involved_cats": {
-        "m_c": {}
-    }
-},
-{
-    "event_id": "ocpd_obsessions1",
-    "strings": [],
-    "involved_cats": {
-        "m_c": {},
-        "r_c0": {
-            "status": [
-                "healer",
-                "healer apprentice"
-            ],
-            "group": [
-                "match:m_c"
-            ]
+    {
+        "event_id": "ocpd_obsessions0",
+        "strings": [
+            "m_c just can't stop thinking about {PRONOUN/m_c/poss] obsessions, no matter how hard {PRONOUN/m_c/subject} {VERB/m_c/try/tries}.",
+            "m_c is obsessing over an unlikely outcome.",
+            "m_c is having intrusive thoughts, and it's clearly distressing {PRONOUN/m_c/object}.",
+            "m_c is experiencing obsessions.",
+            "m_c can't stop obsessing over an event from the past: what if {PRONOUN/m_c/subject} had acted differently?"
+        ],
+        "involved_cats": {
+            "m_c": {}
         }
     }
-}
 ]

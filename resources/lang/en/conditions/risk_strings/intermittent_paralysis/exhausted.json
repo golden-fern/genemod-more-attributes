@@ -2,26 +2,12 @@
     {
         "event_id": "cond_risk0",
         "strings": [
+            "m_c's intermittent paralysis has left {PRONOUN/m_c/object} exhausted.",
+                        "m_c is a little extra tired from getting around this moon."
+
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

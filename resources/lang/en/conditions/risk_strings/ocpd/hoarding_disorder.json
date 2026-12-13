@@ -1,7 +1,10 @@
 [
 {
     "event_id": "ocpd_hoarding_disorder0",
-    "strings": [],
+    "strings": [
+        "m_c has begun hoarding trinkets in {PRONOUN/m_c/poss} nest, and, when questioned, only says that they \"have to.\"",
+        "m_c has begun to hoard a small pile of useless trinkets, and hisses at any cat who comes near it."
+    ],
     "involved_cats": {
         "m_c": {}
     }
