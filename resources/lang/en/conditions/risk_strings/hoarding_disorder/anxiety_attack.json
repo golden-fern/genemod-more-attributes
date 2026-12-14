@@ -1,14 +1,19 @@
 [
 {
     "event_id": "hoarding_disorder_anxiety_attack0",
-    "strings": [],
+    "strings": [
+        "m_c is having an anxiety aattack.",
+        "m_c has had anxiety attack."
+    ],
     "involved_cats": {
         "m_c": {}
     }
 },
 {
     "event_id": "hoarding_disorder_anxiety_attack1",
-    "strings": [],
+    "strings": [
+        "r_c0 gives m_c some herbs to help {PRONOUN/m_c/object} calm down from {PRONOUN/m_c/poss} anxiety attack."
+    ],
     "involved_cats": {
         "m_c": {},
         "r_c0": {

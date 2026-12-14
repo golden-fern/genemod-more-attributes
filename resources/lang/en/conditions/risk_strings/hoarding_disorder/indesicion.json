@@ -1,25 +1,12 @@
 [
 {
     "event_id": "hoarding_disorder_indesicion0",
-    "strings": [],
+    "strings": [
+        "m_c knows {PRONOUN/m_c/subject} can't hold on to <i>all<i/> this stuff, but {PRONOUN/m_c/subjject} just can't decide what to get rid of.",
+        "m_c is having indesicion."
+    ],
     "involved_cats": {
         "m_c": {}
-    }
-},
-{
-    "event_id": "hoarding_disorder_indesicion1",
-    "strings": [],
-    "involved_cats": {
-        "m_c": {},
-        "r_c0": {
-            "status": [
-                "healer",
-                "healer apprentice"
-            ],
-            "group": [
-                "match:m_c"
-            ]
-        }
     }
 }
 ]

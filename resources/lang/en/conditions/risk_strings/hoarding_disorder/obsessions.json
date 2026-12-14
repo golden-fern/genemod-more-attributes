@@ -1,7 +1,9 @@
 [
 {
     "event_id": "hoarding_disorder_obsessions0",
-    "strings": [],
+    "strings": [
+        "m_c is worrying {PRONOUN/m_c/self} in circles over every little thing that could happen."
+    ],
     "involved_cats": {
         "m_c": {}
     }
