@@ -1,6 +1,6 @@
 [
     {
-        "event_id": "schizoaffective_catatonia0",
+        "event_id": "schizophrenia_catatonia0",
         "strings": [
             "m_c has become catatonic.",
             "m_c is experiencing catatonia.",
@@ -11,7 +11,7 @@
         }
     },
 	{
-        "event_id": "schizoaffective_catatonia1",
+        "event_id": "schizophrenia_catatonia1",
         "strings": [
             "r_c0 brings m_c into {PRONOUN/r_c0/poss} den to monitor {PRONOUN/m_c/object} during {PRONOUN/m_c/poss} catatonia."
         ],
