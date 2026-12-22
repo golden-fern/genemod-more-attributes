@@ -1,15 +1,19 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "schizoaffective_psychotic_episode0",
         "strings": [
+            "m_c is completely convinced that every cat in the Clan has it out for {PRONOUN/m_c/object}, despite any evidence to the contrary.",
+			"m_c is struggling to differentiate hallucinations and delusions from reality.",
+            "m_c is having a psychotic episode."
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "schizoaffective_psychotic_episode1",
         "strings": [
+            "r_c0 listens to m_c talk about the symptoms {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} been having, and suggests that {PRONOUN/m_c/subject} may be having a psychotic episode."
         ],
         "involved_cats": {
             "m_c": {},

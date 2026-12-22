@@ -1,15 +1,18 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "bipolar_ii_anxiety_attack0",
         "strings": [
+            			"m_c keeps going in circles, worriedly pacing and unable to settle down to sleep properly."
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "bipolar_ii_anxiety_attack1",
         "strings": [
+            			"It's not uncommon for m_c to come into the healer's den with worries and troubles swirling around {PRONOUN/m_c/poss} head. r_c0 has a specific pile of herbs set aside just for when {PRONOUN/m_c/subject} {VERB/m_c/need/needs} them. Or simply for when {PRONOUN/m_c/poss} {VERB/m_c/need/needs} to talk."
+
         ],
         "involved_cats": {
             "m_c": {},

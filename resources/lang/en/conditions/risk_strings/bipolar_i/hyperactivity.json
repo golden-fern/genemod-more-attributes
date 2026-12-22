@@ -1,27 +1,12 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "bipolar_i_hyperactivity0",
         "strings": [
+            "m_c has more energy than usual, rapdily zooming around the camp.",
+			"m_c feels filled with the need to move, to jump around and just move."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

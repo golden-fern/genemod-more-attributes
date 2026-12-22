@@ -1,27 +1,12 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "bipolar_ii_insomnia0",
         "strings": [
+            "While it's good for m_c to keep busy at night, {PRONOUN/m_c/poss} denmates worry as they see {PRONOUN/m_c/poss} fur getting messier and messier from lack of energy to care.",
+			"m_c finds {PRONNOUN/m_c/self} unable to sleep at night, haunted by throughts racing through {PRONOUN/m_c/poss} mind."
         ],
         "involved_cats": {
             "m_c": {}
-        }
-    },
-	{
-        "event_id": "cond_risk1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {},
-			"r_c0": {
-                "status": [
-                    "healer",
-					"healer apprentice"
-                ],
-                "group": [
-                    "match:m_c"
-                ]
-            }
         }
     }
 ]

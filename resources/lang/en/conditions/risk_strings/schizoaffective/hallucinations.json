@@ -1,14 +1,18 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "schizoaffective_hallucinations0",
         "strings": [
+            "It's becoming increasingly harder for m_c to understand where reality starts and ends. Figures and shapes dance around {PRONOUN/m_c/object} just outside of {PRONOUN/m_c/poss} vision.",
+			"m_c admits to a Clanmate that {PRONOUN/m_c/subject} {VERB/m_c/are/is} not sure if {PRONOUN/m_c/subject} can actually trust {PRONOUN/m_c/poss} ears and what {PRONOUN/m_c/subject} {VERB/m_c/are/is} hearing anymore.",
+            "m_c can feel bugs crawling on {PRONOUN/m_c/poss} skin, despite {PRONOUN/m_c/poss} clanmates assuring {PRONOUN/m_c/object} that there's nothing there.",
+            "m_c hears whispers on the wind, but when {PRONOUN/m_c/subject} {VERB/m_c/go/goes} to investigate, {PRONOUN/m_c/subject} can't find anything."
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "schizoaffective_hallucinations1",
         "strings": [
         ],
         "involved_cats": {

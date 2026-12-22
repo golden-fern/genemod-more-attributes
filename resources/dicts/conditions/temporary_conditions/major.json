@@ -2039,7 +2039,8 @@
 		},
         "risks": {
 			"indecision": 0.2,
-			"exhausted": 0.2
+			"exhausted": 0.2,
+            "catatonia": 0.05
         },
         "treatment_strength": {
             "1": [

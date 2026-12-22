@@ -1,15 +1,19 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "bipolar_i_depressive_episode0",
         "strings": [
+            			"m_c feels barely able to do {PRONOUN/m_c/poss} in-camp jobs this moon.",
+"m_c is experiencing a depressive episode."
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "bipolar_i_depressive_episode1",
         "strings": [
+            			"Recently, m_c has been feeling so worn down. It's all that {PRONOUN/m_c/subject} can do to explain to r_c0 the awful overwhelming feeling that prickles just beneath {PRONOUN/m_c/poss} fur."
+
         ],
         "involved_cats": {
             "m_c": {},

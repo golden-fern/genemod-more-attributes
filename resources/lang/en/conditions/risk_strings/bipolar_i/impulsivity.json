@@ -1,12 +1,33 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "bipolar_i_impulsivity0",
         "strings": [
-            "m_c has been acting impulsively lately.",
-            "m_c impulsively runs off before {PRONOUN/m_c/subject} are even told {PRONOUN/m_c/poss} patrol assignment."
+            "It's all m_c can do to even halfway remain on task, {PRONOUN/m_c/subject} {VERB/m_c/are/is} doing things without thinking.",
+			"m_c took a piece of prey from the pile and spent the rest of the day looking like {PRONOUN/m_c/subject} might cry.",
+            "m_c has been behaving impulsively lately.",
+            "m_c is doing things without thinking."
         ],
         "involved_cats": {
             "m_c": {}
+        }
+    },
+	{
+        "event_id": "bipolar_i_impulsivity1",
+        "strings": [
+            			"m_c has impulsively said somethings that {PRONOUN/m_c/subject} {VERB/m_c/don't/doesn't} mean to r_c0."
+
+        ],
+        "involved_cats": {
+            "m_c": {},
+			"r_c0": {
+                "status": [
+                    "healer",
+					"healer apprentice"
+                ],
+                "group": [
+                    "match:m_c"
+                ]
+            }
         }
     }
 ]

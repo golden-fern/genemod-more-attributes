@@ -1,15 +1,22 @@
 [
     {
-        "event_id": "cond_risk0",
+        "event_id": "bipolar_ii_delusions0",
         "strings": [
+            "m_c is absolutely certain that an outsider is following {PRONOUN/m_c/object} wherever they go and insists {PRONOUN/m_c/subject} {VERB/m_c/need/needs} protection.",
+    		"m_c is certain that {PRONOUN/m_c/poss} Clanmates despise {PRONOUN/m_c/object}. {PRONOUN/m_c/poss/CAP} fur prickles when a Clanmate mentions that {PRONOUN/m_c/subject} {VERB/m_c/seem/seems} different.",
+            "m_c is experiencing delusions.",
+            "Despite knowing it's not true, m_c just can't shake the feeling that StarClan is talking to <i>{PRONOUN/m_c/object}<i/>."
+
         ],
         "involved_cats": {
             "m_c": {}
         }
     },
 	{
-        "event_id": "cond_risk1",
+        "event_id": "bipolar_ii_delusions1",
         "strings": [
+            "m_c scoffs when r_c0 offers herbs to calm {PRONOUN/m_c/object} down. Can't {PRONOUN/r_c0/subject} tell that m_c has been chosen by StarClan to save all the Clans?",
+    		"m_c comes crying into r_c0's den, insisting that {PRONOUN/m_c/poss} teeth are falling out, even after repeated assurances that they're not."
         ],
         "involved_cats": {
             "m_c": {},

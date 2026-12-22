@@ -4,7 +4,10 @@
         "strings": [
             "m_c is experiencing a depressive episode.",
             "m_c's depression has been especially bad this moon.",
-            "m_c just stares at the wall, unable to bring {PRONOUN/m_c/self} to get out of {PRONOUN/m_c/poss} nest."
+            "m_c just stares at the wall, unable to bring {PRONOUN/m_c/self} to get out of {PRONOUN/m_c/poss} nest.",
+				"m_c's Clanmates bring {PRONOUN/m_c/object} a little bit of extra prey and bedding while {PRONOUN/m_c/subject} {VERB/m_c/lay/lays} in {PRONOUN/m_c/poss} nest, weighed down and exhausted.",
+				"Part of {PRONOUN/m_c/object} wishes it were raining, as m_c likes the sound, which is like a lullaby to take {PRONOUN/m_c/object} away from the deep bone seated exhaustion.",
+				"m_c feels barely able to do {PRONOUN/m_c/poss} in-camp jobs this moon."
         ],
         "involved_cats": {
             "m_c": {}
@@ -13,7 +16,9 @@
 	{
         "event_id": "cond_risk1",
         "strings": [
-            "r_c0 is concerned about m_c, {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} been dealing with a bout of depression."
+            "r_c0 is concerned about m_c, {PRONOUN/m_c/subject}{VERB/m_c/'ve/'s} been dealing with a bout of depression.",
+                        "m_c comes into the medicine den, looking barely able to carry {PRONOUN/m_c/self} on {PRONOUN/m_c/poss} paws.",
+				"r_c0 goes on a den visit to check in on m_c. {PRONOUN/m_c/subject/CAP}{VERB/m_c/'ve/'s} been blankly staring at the den wall for most of the afternoon."
         ],
         "involved_cats": {
             "m_c": {},
