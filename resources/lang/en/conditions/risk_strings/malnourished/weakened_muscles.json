@@ -1,8 +1,9 @@
 [
     {
-        "event_id": "weak_leg_condname0",
+        "event_id": "malnourished_weakened_muscles0",
         "strings": [
-			
+			"m_c's malnourishment has left {PRONOUN/m_c/object} with weakened muscles.",
+            "m_c's muscles have grown weak from malnourishment."
         ],
         "involved_cats": {
             "m_c": {},
@@ -14,14 +15,6 @@
                     "match:m_c"
                 ]
             }
-        }
-    },
-    {
-        "event_id": "weak_leg_condname1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {}
         }
     }
 ]

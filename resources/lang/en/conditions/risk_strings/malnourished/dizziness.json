@@ -1,8 +1,9 @@
 [
     {
-        "event_id": "weak_leg_condname0",
+        "event_id": "malnourished_dizziness0",
         "strings": [
-			
+			"m_c stands up and quickly sits back down, too dizzy to even try walking.",
+            "m_c's malnourishment has cause {PRONOUN/m_c/object} to become dizzy."
         ],
         "involved_cats": {
             "m_c": {},
@@ -14,14 +15,6 @@
                     "match:m_c"
                 ]
             }
-        }
-    },
-    {
-        "event_id": "weak_leg_condname1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {}
         }
     }
 ]

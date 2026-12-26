@@ -1,8 +1,10 @@
 [
     {
-        "event_id": "weak_leg_condname0",
+        "event_id": "malnourished_tremors0",
         "strings": [
-			
+			"m_c's malnourishment has left {PRONOUN/m_c/object} shaking.",
+            "m_c is experiencing tremors.",
+            "m_c is experiencing tremors from {PRONOUN/m_c/poss} malnourishment."
         ],
         "involved_cats": {
             "m_c": {},
@@ -14,14 +16,6 @@
                     "match:m_c"
                 ]
             }
-        }
-    },
-    {
-        "event_id": "weak_leg_condname1",
-        "strings": [
-        ],
-        "involved_cats": {
-            "m_c": {}
         }
     }
 ]

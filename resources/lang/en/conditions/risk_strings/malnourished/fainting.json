@@ -1,8 +1,9 @@
 [
     {
-        "event_id": "weak_leg_condname0",
+        "event_id": "malnourished_fainting0",
         "strings": [
-			
+			"m_c's malnourishment has caused {PRONOUN/m_c/object} to faint.",
+            "Exhausted, m_c faints in the middle of camp. It seems {PRONOUN/m_c/subject} fainted from malnourishment."
         ],
         "involved_cats": {
             "m_c": {},
@@ -19,6 +20,7 @@
     {
         "event_id": "weak_leg_condname1",
         "strings": [
+            "r_c0 worries over m_c after {PRONOUN/m_c/poss} fainting episode: r_c0 knew {PRONOUN/m_c/subject} {VERB/m_c/were/was} malnourished, but {PRONOUN/r_c0/subject} didn't know it was this bad."
         ],
         "involved_cats": {
             "m_c": {}

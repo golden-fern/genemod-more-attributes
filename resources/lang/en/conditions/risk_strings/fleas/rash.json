@@ -2,6 +2,8 @@
     {
         "event_id": "cond_risk0",
         "strings": [
+            "m_c has gotten a rash from all {PRONOUN/m_c/poss} flea bites.",
+            "m_c has developed a rash."
         ],
         "involved_cats": {
             "m_c": {}
@@ -10,6 +12,7 @@
 	{
         "event_id": "cond_risk1",
         "strings": [
+            "r_c0 carefully applies a poultice to m_c's rash, not reacting when {PRONOUN/m_c/subject} {VERB/m_c/wince/winces}."
         ],
         "involved_cats": {
             "m_c": {},
