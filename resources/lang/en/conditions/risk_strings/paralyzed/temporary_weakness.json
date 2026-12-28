@@ -1,25 +1,12 @@
 [
 {
     "event_id": "paralyzed_temporary_weakness0",
-    "strings": [],
+    "strings": [
+        "m_c's paralysis has left {PRONOUN/m_c/object} weak recently.",
+        "m_c's paralysis has made it a struggle to move around.",
+        "m_c's body feels a bit weaker this moon."
+    ],
     "involved_cats": {
         "m_c": {}
     }
-},
-{
-    "event_id": "paralyzed_temporary_weakness1",
-    "strings": [],
-    "involved_cats": {
-        "m_c": {},
-        "r_c0": {
-            "status": [
-                "healer",
-                "healer apprentice"
-            ],
-            "group": [
-                "match:m_c"
-            ]
-        }
-    }
-}
-]
+}]
