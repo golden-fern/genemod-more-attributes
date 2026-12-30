@@ -1,0 +1,12 @@
+[
+    {
+        "event_id": "sore_throat_verbal_shutdown1",
+        "strings": [
+            "The sore throat has made speaking too painful, m_c decides to use tail signals for now until it clears up.",
+            "m_c is having a verbal shutdown from {PRONOUN/m_c/poss} sore throat."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]

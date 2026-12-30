@@ -1,0 +1,31 @@
+[
+    {
+        "event_id": "bee_sting_anaphylaxis0",
+        "strings": [
+						"r_c0 frantically searches the herbstock for oak and elder leaves, {PRONOUN/r_c0/subject} {VERB/r_c0/have/has} to stop the swelling m_c's experiencing immediately."
+
+        ],
+        "involved_cats": {
+            "m_c": {},
+            "r_c0": {
+                "status": [
+                    "healer"
+                ],
+                "group": [
+                    "match:m_c"
+                ]
+            }
+        }
+    },
+    {
+        "event_id": "bee_sting_anaphylaxis1",
+        "strings": [
+            			"It turns out that m_c is severely allergic to bees. {PRONOUN/m_c/poss/CAP} throat cloasing up and breathing becoming a struggle evidence of that.",
+			"While ordinarily a bee sting is only a minor issue, poor m_c has gone into anaphylaxis from {PRONOUN/m_c/imposs}.",
+            "m_c has had an anaphylactic reaction to {PRONOUN/m_c/poss} bee sting."
+        ],
+        "involved_cats": {
+            "m_c": {}
+        }
+    }
+]
