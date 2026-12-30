@@ -1,8 +1,9 @@
 [
     {
-        "event_id": "weak_leg_condname0",
+        "event_id": "stomachache_nausea0",
         "strings": [
-			
+			            			"r_c0 has noticed that m_c is struggling to eat, it appears that {PRONOUN/m_c/poss} stomachache has left {PRONOUN/m_c/object} nauseous."
+
         ],
         "involved_cats": {
             "m_c": {},
@@ -17,8 +18,9 @@
         }
     },
     {
-        "event_id": "weak_leg_condname1",
+        "event_id": "stomachache_nausea1",
         "strings": [
+			"The aching in m_c's stomach has resulted in some nausea."
         ],
         "involved_cats": {
             "m_c": {}

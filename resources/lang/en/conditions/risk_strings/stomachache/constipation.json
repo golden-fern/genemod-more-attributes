@@ -1,8 +1,10 @@
 [
     {
-        "event_id": "weak_leg_condname0",
+        "event_id": "stomachache_constipation0",
         "strings": [
-			
+                                    			"With some worry m_c goes to r_c0 to embarrassingly talk about how {PRONOUN/m_c/subject} {VERB/m_c/haven't/hasn't} been able to properly go to the dirtplace. r_c0 patiently encourages {PRONOUN/m_c/object} to have more water and {PRONOUN/m_c/poss} herbs to keep up energy."
+
+
         ],
         "involved_cats": {
             "m_c": {},
@@ -17,8 +19,10 @@
         }
     },
     {
-        "event_id": "weak_leg_condname1",
+        "event_id": "stomachache_constipation1",
         "strings": [
+						"It would seem the bloat from m_c's stomache has made it more difficult for {PRONOUN/m_c/object} to properly go, {PRONOUN/m_c/poss} Clanmates worry seeing them straining for hours at the dirtplace stuck.",
+                        "m_c has become constipated."
         ],
         "involved_cats": {
             "m_c": {}

@@ -1,8 +1,9 @@
 [
     {
-        "event_id": "weak_leg_condname0",
+        "event_id": "stomachache_abdominal_pain0",
         "strings": [
-			
+                        			"With a yowl m_c calls to r_c0, the new waves of sheer pain in {PRONOUN/m_c/poss} whole abdomen a lot more intense and spread than expected.",
+						"m_c's stomachache was only the start of the pains that are now radiating through m_c's whole abdomen."
         ],
         "involved_cats": {
             "m_c": {},
@@ -17,8 +18,11 @@
         }
     },
     {
-        "event_id": "weak_leg_condname1",
+        "event_id": "stomachache_abdominal_pain1",
         "strings": [
+            			"With a yowl m_c calls to r_c0, the new waves of sheer pain in {PRONOUN/m_c/poss} whole abdomen a lot more intense and spread than expected.",
+                        			"It looks like m_c's stomachache was just the first hint of some abdomen injury that m_c didn't realise {PRONOUN/m_c/subject} had."
+
         ],
         "involved_cats": {
             "m_c": {}

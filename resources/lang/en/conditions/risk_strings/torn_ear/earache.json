@@ -1,8 +1,8 @@
 [
     {
-        "event_id": "weak_leg_condname0",
+        "event_id": "torn_ear_earache0",
         "strings": [
-			
+			"m_c asks r_c0 for some herbs to help with the earcahe {PRONOUN/m_c/subject} {VERB/m_c/have/has} developed."
         ],
         "involved_cats": {
             "m_c": {},
@@ -17,8 +17,10 @@
         }
     },
     {
-        "event_id": "weak_leg_condname1",
+        "event_id": "torn_ear_earache1",
         "strings": [
+            "m_c has gotten an earache.",
+            "m_c's torn ear is aching."
         ],
         "involved_cats": {
             "m_c": {}
