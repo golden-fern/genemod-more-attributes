@@ -1,25 +1,13 @@
 [
 {
     "event_id": "narcolepsy_exhausted0",
-    "strings": [],
+    "strings": [
+        "m_c has been exhausted lately.",
+        "m_c's narcolepsy has left {PRONOUN/m_c/object} exhausted.",
+        "m_c has felt on the verge of passing out from exhaustion."
+    ],
     "involved_cats": {
         "m_c": {}
-    }
-},
-{
-    "event_id": "narcolepsy_exhausted1",
-    "strings": [],
-    "involved_cats": {
-        "m_c": {},
-        "r_c0": {
-            "status": [
-                "healer",
-                "healer apprentice"
-            ],
-            "group": [
-                "match:m_c"
-            ]
-        }
     }
 }
 ]

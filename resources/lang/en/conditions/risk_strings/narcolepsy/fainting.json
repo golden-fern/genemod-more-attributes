@@ -1,14 +1,20 @@
 [
 {
     "event_id": "narcolepsy_fainting0",
-    "strings": [],
+    "strings": [
+        "m_c's narcolepsy has caused {PRONOUN/m_c/object} to faint again.",
+        "m_c has fainted.",
+        "m_c is having a fainting episode."
+    ],
     "involved_cats": {
         "m_c": {}
     }
 },
 {
     "event_id": "narcolepsy_fainting1",
-    "strings": [],
+    "strings": [
+        "m_c wakes up in r_c0's den, it seems {PRONOUN/m_c/subject} fainted again."
+    ],
     "involved_cats": {
         "m_c": {},
         "r_c0": {

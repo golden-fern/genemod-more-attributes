@@ -1,0 +1,12 @@
+[
+{
+    "event_id": "hypoventilation_fatigue0",
+    "strings": [
+        "m_c's slow breathing has caused {PRONOUN/m_c/object} to become fatigued.",
+        "m_c has become fatigued."
+    ],
+    "involved_cats": {
+        "m_c": {}
+    }
+}
+]

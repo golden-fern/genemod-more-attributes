@@ -1,14 +1,19 @@
 [
 {
     "event_id": "hyperventilation_breathless_fit0",
-    "strings": [],
+    "strings": [
+        "m_c's rapid breathing has caused {PRONOUN/m_c/object} to have a breathless fit.",
+        "m_c struggles to breathe through the hyperventilation."
+    ],
     "involved_cats": {
         "m_c": {}
     }
 },
 {
     "event_id": "hyperventilation_breathless_fit1",
-    "strings": [],
+    "strings": [
+        "r_c0 monitors m_c closely, it seems that {PRONOUN/m_c/poss} rapid breathing has caused a breathless fit."
+    ],
     "involved_cats": {
         "m_c": {},
         "r_c0": {

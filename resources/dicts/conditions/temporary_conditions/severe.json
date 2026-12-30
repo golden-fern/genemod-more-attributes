@@ -1268,7 +1268,8 @@
         "infectiousness": 0.0,
         "immune_system_effect": 0.0,
         "side_effect": {
-			"delusions": 0.2
+			"delusions": 0.2,
+            "hallucinations": 0.2
 		},
         "progression": {
 			"temporary_weakness": {
@@ -1290,7 +1291,10 @@
 			"fever": 0.1,
 			"hypotension": 0.02,
 			"hypertension": 0.02,
-			"tachycardia": 0.02
+			"tachycardia": 0.02,
+            "brachycardia": 0.01,
+            "hypoventilation": 0.03,
+            "hyperventilation": 0.02
         },
         "treatment_strength": {
             "1": [

@@ -2021,7 +2021,7 @@
 	"depressive_episode": {
         "tags": [],
         "severity": "major",
-        "duration": 4,
+        "duration": 3,
         "mortality": {
 		},
         "infectiousness": 0.0,
@@ -2058,7 +2058,7 @@
 	"manic_episode": {
         "tags": [],
         "severity": "major",
-        "duration": 4,
+        "duration": 3,
         "mortality": {
 		},
         "infectiousness": 0.0,
@@ -2897,7 +2897,8 @@
 		},
         "risks": {
             "dizziness": 0.2,
-            "tachycardia": 0.1
+            "fatigue": 0.2,
+            "hypertension": 0.05
         },
         "treatment_strength": {
             "1": [

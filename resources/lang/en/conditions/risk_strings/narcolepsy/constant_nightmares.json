@@ -1,14 +1,20 @@
 [
 {
     "event_id": "narcolepsy_constant_nightmares0",
-    "strings": [],
+    "strings": [
+        "m_c has been having nightmares.",
+        "m_c wakes from the ngihtmare {PRONOUN/m_c/subject} {VERB/m_c/were/was} having with a start.",
+        "It seems m_c's nightmares have returned."
+    ],
     "involved_cats": {
         "m_c": {}
     }
 },
 {
     "event_id": "narcolepsy_constant_nightmares1",
-    "strings": [],
+    "strings": [
+        "m_c pads into r_c0's den late at night, looking for the herbs {PRONOUN/r_c0/subject} had set aside for if {PRONOUN/m_c/subject} had nightmares again."
+    ],
     "involved_cats": {
         "m_c": {},
         "r_c0": {
