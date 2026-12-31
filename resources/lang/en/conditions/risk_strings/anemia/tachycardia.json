@@ -1,14 +1,20 @@
 [
 {
     "event_id": "anemia_tachycardia0",
-    "strings": [],
+    "strings": [
+        "m_c has developed tachycardia.",
+        "m_c's heart is beating much faster than is safe or normal.",
+        "m_c has become  tacycardic from anemia."
+    ],
     "involved_cats": {
         "m_c": {}
     }
 },
 {
     "event_id": "anemia_tachycardia1",
-    "strings": [],
+    "strings": [
+        "r_c0 is concerned about m_c's heart, it seems the anemia is causing it to beat much faster than normal."
+    ],
     "involved_cats": {
         "m_c": {},
         "r_c0": {

@@ -1,14 +1,19 @@
 [
 {
     "event_id": "itchy_skin_rash0",
-    "strings": [],
+    "strings": [
+        "m_c's itchy skin has led to a rash.",
+        "m_c has developed a rash."
+    ],
     "involved_cats": {
         "m_c": {}
     }
 },
 {
     "event_id": "itchy_skin_rash1",
-    "strings": [],
+    "strings": [
+    "r_c0 gives m_c an herbal paste to apply to {PRONOUN/m_c/poss} newly-formed rash."
+    ],
     "involved_cats": {
         "m_c": {},
         "r_c0": {

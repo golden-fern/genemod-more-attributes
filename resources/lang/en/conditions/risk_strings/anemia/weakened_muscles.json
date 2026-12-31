@@ -1,14 +1,19 @@
 [
 {
     "event_id": "anemia_weakened_muscles0",
-    "strings": [],
+    "strings": [
+        "m_c's anemia has left {PRONOUN/m_c/object} with weakened muscles.",
+        "m_c's muscles have been weakened by anemia."
+    ],
     "involved_cats": {
         "m_c": {}
     }
 },
 {
     "event_id": "anemia_weakened_muscles1",
-    "strings": [],
+    "strings": [
+        "m_c's weaked muscles, r_c0 says, are caused by {PRONOUN/m_c/poss} anemia."
+    ],
     "involved_cats": {
         "m_c": {},
         "r_c0": {
